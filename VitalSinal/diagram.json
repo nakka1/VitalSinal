@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Equipe VitalSinal",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "potFC", "top": -60, "left": -220, "attrs": { "label": "FC" } },
+    { "type": "wokwi-potentiometer", "id": "potSpO2", "top": 60, "left": -220, "attrs": { "label": "SpO2" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "potFC:VCC", "esp:3V3", "red", [] ],
+    [ "potFC:GND", "esp:GND.1", "black", [] ],
+    [ "potFC:SIG", "esp:34", "orange", [] ],
+    [ "potSpO2:VCC", "esp:3V3", "red", [] ],
+    [ "potSpO2:GND", "esp:GND.1", "black", [] ],
+    [ "potSpO2:SIG", "esp:35", "orange", [] ]
+  ],
+  "dependencies": {}
+}

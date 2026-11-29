@@ -1,0 +1,8 @@
+registro;datahora;codigo;idade;sexo;raca_cor;doenca_falciforme;fc_bpm;spo2_pct;temp_c;pas;pad;classe_pa;nivel;alerta
+1;2026-11-18 19:25:25;T-014;25;Masculino;Parda;0;187;99;35.0;60;60;PA otima;2;PA otima. FC critica. 
+2;2026-11-18 19:49:34;01;43;Feminino;Preta;0;187;99;36.0;110;70;PA otima;2;PA otima. FC critica. 
+3;2026-11-18 19:55:02;03;43;Feminino;Preta;0;187;100;36.5;110;75;PA otima;2;PA otima. FC critica. 
+4;2026-11-27 01:17:41;T-04;25;Masculino;Preta;0;93;100;35.0;90;60;PA otima;0;PA otima. Sinais dentro da faixa;88;133359
+5;2026-11-28 08:18:09;05;40;Feminino;Parda;0;86;99;36.0;140;90;HA estagio 1;1;HA estagio 1. Sinais dentro da faixa;70;195235
+6;2026-11-28 08:21:21;06;49;Feminino;Preta;0;79;99;36.0;110;70;PA otima;0;PA otima. Sinais dentro da faixa;84;195212
+7;2026-11-28 08:25:13;07;69;Feminino;Preta;0;79;100;36.0;110;70;PA otima;0;PA otima. Sinais dentro da faixa;66;177795

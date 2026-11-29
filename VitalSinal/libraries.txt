@@ -1,0 +1,3 @@
+# O modo simulação não usa bibliotecas externas.
+# Para o sensor real (MODO_SIMULACAO 0), instale na Arduino IDE:
+# SparkFun MAX3010x Pulse and Proximity Sensor Library
